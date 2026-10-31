@@ -231,5 +231,10 @@ ambiguity here but hopefully nothing catastrophically broken.]"""
             AGAINST on 9383
             FOR on 9384
         }
+
+        votes(msh210) {
+            FOR on 9382
+            AGAINST on 9383
+        }
     }
 }
