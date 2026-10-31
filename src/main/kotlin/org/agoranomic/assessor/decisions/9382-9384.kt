@@ -219,5 +219,11 @@ ambiguity here but hopefully nothing catastrophically broken.]"""
             AGAINST on 9383
             FOR on 9384
         }
+
+        votes(Forest) {
+            FOR on 9382
+            FOR on 9383
+            FOR on 9384
+        }
     }
 }
