@@ -7,6 +7,7 @@ import org.agoranomic.assessor.dsl.votes.complexityBonuses
 import org.agoranomic.assessor.dsl.votes.endorseOfficer
 import org.agoranomic.assessor.dsl.votes.onOrdinaryProposals
 import org.agoranomic.assessor.lib.vote.VoteKind.FOR
+import org.agoranomic.assessor.lib.vote.VoteKind.PRESENT
 
 @UseAssessment
 fun assessment9381() = assessment {
@@ -91,6 +92,10 @@ with:
 
         votes(Mischief) {
             FOR on 9381
+        }
+
+        votes(Janet) {
+            PRESENT on 9381
         }
     }
 }
