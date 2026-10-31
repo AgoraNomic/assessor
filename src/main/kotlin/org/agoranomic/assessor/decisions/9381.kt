@@ -97,5 +97,9 @@ with:
         votes(Janet) {
             PRESENT on 9381
         }
+
+        votes(Murphy) {
+            PRESENT on 9381
+        }
     }
 }
