@@ -233,7 +233,6 @@ ambiguity here but hopefully nothing catastrophically broken.]"""
         }
 
         votes(msh210) {
-            FOR on 9382
             AGAINST on 9383
         }
 
