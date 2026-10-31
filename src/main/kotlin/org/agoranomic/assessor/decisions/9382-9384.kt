@@ -225,5 +225,11 @@ ambiguity here but hopefully nothing catastrophically broken.]"""
             FOR on 9383
             FOR on 9384
         }
+
+        votes(Murphy) {
+            FOR on 9382
+            AGAINST on 9383
+            FOR on 9384
+        }
     }
 }
