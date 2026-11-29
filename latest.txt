@@ -1,19 +1,21 @@
-RESOLUTION OF PROPOSALS 9381
-============================
+RESOLUTION OF PROPOSALS 9382-9384
+=================================
 
 THIS IS AN AUTOMATICALLY GENERATED REPORT.
 SOME INFORMATION MAY DIFFER FROM THE HISTORICAL REPORT.
 THE ASSESSMENT SENT TO THE PUBLIC FORUM IS THE DEFINITIVE SOURCE OF HISTORICAL INFORMATION.
 
-The official historical report is located at https://mailman.agoranomic.org/cgi-bin/mailman/private/agora-official/2026-October/019675.html
+The official historical report is located at https://mailman.agoranomic.org/cgi-bin/mailman/private/agora-official/2026-October/019676.html
 
-ID    Title      Result 
-------------------------
-9381  Less Pure  ADOPTED
+ID    Title            Result  
+-------------------------------
+9382  Self-Scampering  ADOPTED 
+9383  Emoji Auctions   REJECTED
+9384  Color            ADOPTED 
 
 I hereby resolve the Agoran decisions to adopt the below proposals.
 
-The quorum for all below decisions was 5.
+The quorum for all below decisions was 6.
 
 VOTING STRENGTHS
 ================
@@ -27,47 +29,86 @@ $: player has voting strength 4
 PROPOSALS
 =========
 
-PROPOSAL 9381 (Less Pure)
-AUTHOR: Mischief
+PROPOSAL 9382 (Self-Scampering)
+AUTHOR: Galle
 CLASS: ORDINARY
-FOR (2): Mischief^, Ronic
-AGAINST (0): 
-PRESENT (3): Galle, Janet^, Murphy^
-BALLOTS: 5
-AI (F/A): 9/0 (AI=1.5)
-POPULARITY: 0.400
+FOR (5): 4st, Cosmo, Galle, Mischief^, Murphy^
+AGAINST (1): Janet^
+PRESENT (0): 
+BALLOTS: 6
+AI (F/A): 21/6 (AI=1.0)
+POPULARITY: 0.667
 OUTCOME: ADOPTED
-[
-Galle: ais523 is the Referee: Endorsement of non-voter ais523: Inextricable
-]
+
+PROPOSAL 9383 (Emoji Auctions)
+AUTHOR: Ronic
+CLASS: ORDINARY
+FOR (1): 4st
+AGAINST (5): Galle, Janet^, Mischief^, Murphy^, msh210
+PRESENT (1): Cosmo
+BALLOTS: 7
+AI (F/A): 3/24 (AI=1.0)
+POPULARITY: -0.571
+OUTCOME: REJECTED
+
+PROPOSAL 9384 (Color)
+AUTHOR: Galle
+CLASS: ORDINARY
+FOR (5): 4st, Cosmo, Galle, Mischief^, Murphy^
+AGAINST (1): Janet^
+PRESENT (0): 
+BALLOTS: 6
+AI (F/A): 21/6 (AI=1.0)
+POPULARITY: 0.667
+OUTCOME: ADOPTED
 
 The full text of each ADOPTED proposal is included below:
 
 //////////////////////////////////////////////////////////////////////
-ID: 9381
-Title: Less Pure
-Adoption index: 1.5
-Author: Mischief
+ID: 9382
+Title: Self-Scampering
+Adoption index: 1.0
+Author: Galle
 Co-authors: 
 
 
-Amend rule 2711 (Outshining the Sun) by replacing the text reading:
+Amend Rule 2701 ("Stamp Scamp") by replacing the word "another" with "a".
 
-       Upon a correct announcement from a player that eir radiance is 100
-       or more (correctly specifying the amount), e Outshines the Sun.
+[Inspired by mischief's recent attempt to grant emself a stamp; I
+honestly don't see any reason why this power should not be usable on
+oneself, an extra stamp per quarter is hardly going to break anything.]
 
-       When a pure player Outshines the Sun, the following happen in
-       order:
+//////////////////////////////////////////////////////////////////////
+ID: 9384
+Title: Color
+Adoption index: 1.0
+Author: Galle
+Co-authors: ais523, Murphy
 
-       * That player (the Luminary) wins the game.
 
-with:
+Enact a new power 1 rule, entitled "Color", with the following text:
+---
+Color is a secured player switch with values grey (default), green,
+purple, and orange. The Paintor is an office, responsible for tracking
+color. Whenever an active player is grey, the Paintor SHALL, in a timely
+fashion, randomly select either green, purple, or orange, and announce
+the player and the result. Upon such an announcement, the player's color
+is switched to the selected value.
 
-       Upon a correct announcement from a player that eir radiance is 100
-       or more (correctly specifying the amount), e Outshines the Sun and
-       wins the game.
+For each non-default color, the first time per week that a proposal
+submitted by a player of that color is adopted, all other players of
+that color gain 5 radiance.
 
-       When a player wins the game this way (syn. for such a player: the
-       Luminary), the following happen in order:
+A player CAN, but SHALL NOT, flip eir color to green, purple, or orange
+once per month by announcement.
+
+Players are ENCOURAGED to attribute great significance to eir color and
+what it says about em as a person.
+---
+
+[This is mostly a silly subgame intended to provide a simple alternative
+way to gain radiance, so that we could potentially make radiance wins
+require a higher point total. There is at least one intentional
+ambiguity here but hopefully nothing catastrophically broken.]
 
 //////////////////////////////////////////////////////////////////////

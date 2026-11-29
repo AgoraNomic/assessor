@@ -1,9 +1,10 @@
 # Assessor's Archive
 
-[Latest Assessment](9381.txt)
+[Latest Assessment](9382-9384.txt)
 
 List of assessments:
 
+* [9382-9384.txt](9382-9384.txt)
 * [9381.txt](9381.txt)
 * [9377-9380.txt](9377-9380.txt)
 * [9375-9376.txt](9375-9376.txt)
